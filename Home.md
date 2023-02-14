@@ -23,6 +23,8 @@ In het ontwerpen van mijn vernieuwde visitekaartje heb ik niet veel tijd gestoke
 Hier een kleine schets:
 ![Foto 14-02-2023 12 07 50](https://user-images.githubusercontent.com/112861069/218719592-039338d2-6b7e-4057-80c1-df600eff8a00.jpeg width="100" height="100")
 
+<img src="https://user-images.githubusercontent.com/112861069/218719592-039338d2-6b7e-4057-80c1-df600eff8a00.jpeg" width="100" height="100">
+
 
 Een breakdown-schets was niet nodig gezien de code er grotendeels al stond. 
 
