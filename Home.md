@@ -39,7 +39,7 @@ Vervolgens heb ik ervoor gezorgd dat het ingevulde antwoord, te zien is op mijn 
 
 ### Integreren💻
 Nadat dit allemaal gedaan was heb ik de site online gezet met cyclic, hieronder is de live url te zien.  
-<img width="1260" alt="Schermafbeelding 2023-02-14 om 12 06 23" src="https://user-images.githubusercontent.com/112861069/218717437-f762efde-f70e-458e-8174-eba0adbb6169.png" width="500" height="auto">
+<img src="https://user-images.githubusercontent.com/112861069/218717437-f762efde-f70e-458e-8174-eba0adbb6169.png" width="800" height="auto">
 
 ### Testen
 Na het installeren van Node, heb ik tijdens het bouwen de terminal gebruikt. Om deze te installeren gebruikte 'npm install' en vervolgens 'npm start'. Hierdoor kreeg ik een localhost waarop mijn visitekaartje te zien was. 
