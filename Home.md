@@ -21,9 +21,8 @@ Hierna was het de bedoeling dat we ons visitekaartje zouden herbouwen/verbeteren
 In het ontwerpen van mijn vernieuwde visitekaartje heb ik niet veel tijd gestoken, voor deze opdracht wilde ik vooral aandacht besteden aan Node en het gebruiken van API's. Ik heb dus een klein ontwerp gemaakt van een verbeterde visitekaartje en dit gebouwd, verder heb ik mijn code wat verbeterd gezien het er erg slecht uit zag. 
 
 Hier een kleine schets:
-![Foto 14-02-2023 12 07 50](https://user-images.githubusercontent.com/112861069/218719592-039338d2-6b7e-4057-80c1-df600eff8a00.jpeg width="100" height="100")
 
-<img src="https://user-images.githubusercontent.com/112861069/218719592-039338d2-6b7e-4057-80c1-df600eff8a00.jpeg" width="100" height="100">
+<img src="https://user-images.githubusercontent.com/112861069/218719592-039338d2-6b7e-4057-80c1-df600eff8a00.jpeg" width="250" height="250">
 
 
 Een breakdown-schets was niet nodig gezien de code er grotendeels al stond. 
